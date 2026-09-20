@@ -1,5 +1,22 @@
-# 💫 About Me:
-🔭 I’m currently working on: Building an Agentic RAG + GraphRAG system from scratch, exploring knowledge graphs, autonomous agents, and retrieval-augmented generation.<br><br>👯 I’m looking to collaborate on: AI agents, RAG pipelines, GraphRAG, LLM applications, and open-source AI projects.<br><br>🤝 I’m looking for help with: Knowledge graph design, multi-agent systems, evaluation frameworks, and production-ready AI architectures.<br><br>🌱 I’m currently learning: Agentic AI, GraphRAG, vector databases, knowledge graphs, LLM orchestration, and advanced retrieval techniques.<br><br>💬 Ask me about: Python, RAG, GraphRAG, AI agents, LLMs, vector databases, and backend development.<br><br>⚡ Fun fact: I enjoy building AI systems from first principles and experimenting with cutting-edge GenAI concepts.<br><br>
+💫 About Me
+
+🔭 Currently building:
+Agentic AI and GraphRAG systems using LLMs, LangGraph, LangChain, FAISS, and knowledge graphs.
+
+🤖 What I work on:
+AI agents, RAG/GraphRAG, multi-agent workflows, LLM applications, and AI evaluation.
+
+🌱 Currently learning:
+Agentic AI, multi-agent systems, knowledge graphs, vector databases, advanced retrieval, and building reliable GenAI applications.
+
+💬 Ask me about:
+Python, AI/ML, RAG, GraphRAG, LangGraph, LangChain, LLMs, and vector databases.
+
+🚀 Goal:
+Looking to start my career in AI/ML and GenAI, while building practical AI systems and contributing to real-world projects.
+
+⚡ Fun fact:
+I enjoy building AI systems from scratch and experimenting with new GenAI ideas.<br><br>
 
 
 ## 🌐 Socials:
